@@ -1,0 +1,234 @@
+2026-12-17 09:55:25 INFO robots.txt carregado; User-Agent=EstudeGratisEstudoPessoal/1.0 (download de provas para estudo pessoal)
+2026-12-17 09:55:25 INFO === DESCOBERTA DE BANCAS ===
+2026-12-17 09:55:28 INFO Pagina 1: total=41927 cards=50 ultima=839
+2026-12-17 09:57:15 INFO Pagina 50/839 | candidatos=215 | tags=418
+2026-12-17 09:59:05 INFO Pagina 100/839 | candidatos=326 | tags=813
+2026-12-17 10:00:06 WARNING HTTP 500 (1/3) em https://www.estudegratis.com.br/provas/pagina/128
+2026-12-17 10:00:57 INFO Pagina 150/839 | candidatos=326 | tags=1107
+2026-12-17 10:02:48 INFO Pagina 200/839 | candidatos=326 | tags=1318
+2026-12-17 10:04:37 INFO Pagina 250/839 | candidatos=326 | tags=1563
+2026-12-17 10:06:28 INFO Pagina 300/839 | candidatos=326 | tags=1798
+2026-12-17 10:08:17 INFO Pagina 350/839 | candidatos=326 | tags=1995
+2026-12-17 10:10:08 INFO Pagina 400/839 | candidatos=326 | tags=2182
+2026-12-17 10:11:58 INFO Pagina 450/839 | candidatos=326 | tags=2497
+2026-12-17 10:13:48 INFO Pagina 500/839 | candidatos=326 | tags=2751
+2026-12-17 10:15:38 INFO Pagina 550/839 | candidatos=326 | tags=2979
+2026-12-17 10:17:28 INFO Pagina 600/839 | candidatos=326 | tags=3232
+2026-12-17 10:19:18 INFO Pagina 650/839 | candidatos=326 | tags=3544
+2026-12-17 10:21:08 INFO Pagina 700/839 | candidatos=326 | tags=3777
+2026-12-17 10:22:58 INFO Pagina 750/839 | candidatos=326 | tags=4024
+2026-12-17 10:24:48 INFO Pagina 800/839 | candidatos=326 | tags=4269
+2026-12-17 10:26:14 INFO Pagina 839/839 | candidatos=326 | tags=4430
+2026-12-17 10:26:14 INFO Scan concluido: 839 paginas, 338 candidatos, 4430 tags distintas
+2026-12-17 10:26:16 INFO BANCA OK: CESPE                                  tag=cespe                        provas=5163
+2026-12-17 10:26:18 INFO BANCA OK: CESGRANRIO                             tag=cesgranrio                   provas=1797
+2026-12-17 10:26:21 INFO BANCA OK: FGV                                    tag=fgv                          provas=1312
+2026-12-17 10:26:23 INFO BANCA OK: COSEAC                                 tag=coseac                       provas=395
+2026-12-17 10:26:25 INFO BANCA OK: FCC                                    tag=fcc                          provas=2455
+2026-12-17 10:26:27 INFO BANCA OK: FADESP                                 tag=fadesp                       provas=543
+2026-12-17 10:26:29 INFO BANCA OK: IBADE                                  tag=ibade                        provas=199
+2026-12-17 10:26:31 INFO BANCA OK: CS-UFG                                 tag=cs-ufg                       provas=351
+2026-12-17 10:26:34 INFO BANCA OK: FUMARC                                 tag=fumarc                       provas=391
+2026-12-17 10:26:36 INFO BANCA OK: IADES                                  tag=iades                        provas=504
+2026-12-17 10:26:38 INFO BANCA OK: CCV-UFC                                tag=ccv-ufc                      provas=155
+2026-12-17 10:26:40 INFO BANCA OK: NUCEPE                                 tag=nucepe                       provas=173
+2026-12-17 10:26:43 INFO BANCA OK: NC-UFPR                                tag=nc-ufpr                      provas=698
+2026-12-17 10:26:45 INFO BANCA OK: VUNESP                                 tag=vunesp                       provas=1142
+2026-12-17 10:26:47 INFO BANCA OK: UFPR                                   tag=ufpr                         provas=157
+2026-12-17 10:26:49 INFO BANCA OK: IF-PA                                  tag=if-pa                        provas=162
+2026-12-17 10:26:51 INFO BANCA OK: COMPERVE                               tag=comperve                     provas=434
+2026-12-17 10:26:54 INFO BANCA OK: COMVEST UFAM                           tag=comvest-ufam                 provas=40
+2026-12-17 10:26:56 INFO BANCA OK: FUNDATEC                               tag=fundatec                     provas=321
+2026-12-17 10:26:58 INFO BANCA OK: FURB                                   tag=furb                         provas=47
+2026-12-17 10:27:00 WARNING BANCA SEM TAG VALIDA: CES (slug=ces)
+2026-12-17 10:27:02 WARNING BANCA SEM TAG VALIDA: CO (slug=co)
+2026-12-17 10:27:05 INFO BANCA OK: FUNRIO                                 tag=funrio                       provas=490
+2026-12-17 10:27:07 INFO BANCA OK: CESP                                   tag=cesp                         provas=51
+2026-12-17 10:27:09 INFO BANCA OK: IF-ES                                  tag=if-es                        provas=46
+2026-12-17 10:27:11 INFO BANCA OK: UFSC                                   tag=ufsc                         provas=84
+2026-12-17 10:27:13 INFO BANCA OK: CEPS-UFPA                              tag=ceps-ufpa                    provas=113
+2026-12-17 10:27:16 INFO BANCA OK: PR-4 UFRJ                              tag=pr-4-ufrj                    provas=173
+2026-12-17 10:27:18 INFO BANCA OK: UFU-MG                                 tag=ufu-mg                       provas=121
+2026-12-17 10:27:20 WARNING BANCA SEM TAG VALIDA: FUN (slug=fun)
+2026-12-17 10:27:22 INFO BANCA OK: UFMG                                   tag=ufmg                         provas=113
+2026-12-17 10:27:24 WARNING BANCA SEM TAG VALIDA: FA (slug=fa)
+2026-12-17 10:27:27 INFO BANCA OK: IDECAN                                 tag=idecan                       provas=390
+2026-12-17 10:27:29 INFO BANCA OK: IMA                                    tag=ima                          provas=205
+2026-12-17 10:27:31 INFO BANCA OK: UFTM                                   tag=uftm                         provas=31
+2026-12-17 10:27:33 WARNING BANCA SEM TAG VALIDA: FU (slug=fu)
+2026-12-17 10:27:35 INFO BANCA OK: IBFC                                   tag=ibfc                         provas=933
+2026-12-17 10:27:38 INFO BANCA OK: IF-RS                                  tag=if-rs                        provas=196
+2026-12-17 10:27:40 INFO BANCA OK: MPE-GO                                 tag=mpe-go                       provas=43
+2026-12-17 10:27:42 INFO BANCA OK: UFES                                   tag=ufes                         provas=82
+2026-12-17 10:27:44 INFO BANCA OK: Colégio Pedro II                       tag=colegio-pedro-ii             provas=61
+2026-12-17 10:27:46 INFO BANCA OK: COPEVE-UFAL                            tag=copeve-ufal                  provas=487
+2026-12-17 10:27:49 INFO BANCA OK: CPCON                                  tag=cpcon                        provas=157
+2026-12-17 10:27:51 WARNING BANCA SEM TAG VALIDA: FC (slug=fc)
+2026-12-17 10:27:53 INFO BANCA OK: FCM                                    tag=fcm                          provas=124
+2026-12-17 10:27:55 INFO BANCA OK: FUNCERN                                tag=funcern                      provas=127
+2026-12-17 10:27:57 INFO BANCA OK: UECE                                   tag=uece                         provas=12
+2026-12-17 10:27:59 WARNING BANCA SEM TAG VALIDA: COM (slug=com)
+2026-12-17 10:28:02 WARNING BANCA SEM TAG VALIDA: FUND (slug=fund)
+2026-12-17 10:28:04 WARNING BANCA SEM TAG VALIDA: FUNDAT (slug=fundat)
+2026-12-17 10:28:06 WARNING BANCA SEM TAG VALIDA: Instituto (slug=instituto)
+2026-12-17 10:28:08 INFO BANCA OK: INSTITUTO AOCP                         tag=instituto-aocp               provas=1148
+2026-12-17 10:28:11 INFO BANCA OK: Quadrix                                tag=quadrix                      provas=372
+2026-12-17 10:28:13 INFO BANCA OK: SELECON                                tag=selecon                      provas=47
+2026-12-17 10:28:15 INFO BANCA OK: UFAC                                   tag=ufac                         provas=35
+2026-12-17 10:28:17 INFO BANCA OK: UFLA                                   tag=ufla                         provas=43
+2026-12-17 10:28:19 INFO BANCA OK: UFRR                                   tag=ufrr                         provas=8
+2026-12-17 10:28:22 INFO BANCA OK: CETREDE                                tag=cetrede                      provas=188
+2026-12-17 10:28:24 INFO BANCA OK: COPESE - UFPI                          tag=copese-ufpi                  provas=75
+2026-12-17 10:28:26 INFO BANCA OK: COPESE - UFT                           tag=copese-uft                   provas=120
+2026-12-17 10:28:28 WARNING BANCA SEM TAG VALIDA: FEP (slug=fep)
+2026-12-17 10:28:30 WARNING BANCA SEM TAG VALIDA: FG (slug=fg)
+2026-12-17 10:28:32 WARNING BANCA SEM TAG VALIDA: Inst (slug=inst)
+2026-12-17 10:28:35 WARNING BANCA SEM TAG VALIDA: INSTI (slug=insti)
+2026-12-17 10:28:37 WARNING BANCA SEM TAG VALIDA: NUCEP (slug=nucep)
+2026-12-17 10:28:39 INFO BANCA OK: UFGD                                   tag=ufgd                         provas=75
+2026-12-17 10:28:41 INFO BANCA OK: UFSM                                   tag=ufsm                         provas=86
+2026-12-17 10:28:43 INFO BANCA OK: UNEMAT                                 tag=unemat                       provas=14
+2026-12-17 10:28:46 INFO BANCA OK: AMAUC                                  tag=amauc                        provas=74
+2026-12-17 10:28:48 INFO BANCA OK: CETAP                                  tag=cetap                        provas=101
+2026-12-17 10:28:50 WARNING BANCA SEM TAG VALIDA: CEV (slug=cev)
+2026-12-17 10:28:52 WARNING BANCA SEM TAG VALIDA: COPERVE (slug=coperve)
+2026-12-17 10:28:54 INFO BANCA OK: DEPSEC                                 tag=depsec                       provas=6
+2026-12-17 10:28:57 INFO BANCA OK: FEPESE                                 tag=fepese                       provas=965
+2026-12-17 10:28:59 WARNING BANCA SEM TAG VALIDA: FGV pa (slug=fgv-pa)
+2026-12-17 10:29:01 WARNING BANCA SEM TAG VALIDA: FUM (slug=fum)
+2026-12-17 10:29:03 WARNING BANCA SEM TAG VALIDA: FUMARC pa (slug=fumarc-pa)
+2026-12-17 10:29:05 WARNING BANCA SEM TAG VALIDA: FUR (slug=fur)
+2026-12-17 10:29:08 INFO BANCA OK: MS CONCURSOS                           tag=ms-concursos                 provas=414
+2026-12-17 10:29:10 WARNING BANCA SEM TAG VALIDA: SELECO (slug=seleco)
+2026-12-17 10:29:12 INFO BANCA OK: UECE-CEV                               tag=uece-cev                     provas=131
+2026-12-17 10:29:14 INFO BANCA OK: UEPG                                   tag=uepg                         provas=6
+2026-12-17 10:29:16 INFO BANCA OK: UERR                                   tag=uerr                         provas=17
+2026-12-17 10:29:19 INFO BANCA OK: UNIFESP                                tag=unifesp                      provas=42
+2026-12-17 10:29:21 WARNING BANCA SEM TAG VALIDA: ADM&TEC (slug=adm-tec)
+2026-12-17 10:29:23 WARNING BANCA SEM TAG VALIDA: CET (slug=cet)
+2026-12-17 10:29:25 INFO BANCA OK: CONSULPAM                              tag=consulpam                    provas=173
+2026-12-17 10:29:27 INFO BANCA OK: CONSULPLAN                             tag=consulplan                   provas=34
+2026-12-17 10:29:30 INFO BANCA OK: CONTEMAX                               tag=contemax                     provas=29
+2026-12-17 10:29:32 INFO BANCA OK: COPERVE - UFSC                         tag=coperve-ufsc                 provas=112
+2026-12-17 10:29:34 WARNING BANCA SEM TAG VALIDA: FEPE (slug=fepe)
+2026-12-17 10:29:36 WARNING BANCA SEM TAG VALIDA: FGV par (slug=fgv-par)
+2026-12-17 10:29:38 WARNING BANCA SEM TAG VALIDA: FUNDA (slug=funda)
+2026-12-17 10:29:41 WARNING BANCA SEM TAG VALIDA: IB (slug=ib)
+2026-12-17 10:29:43 INFO BANCA OK: IBGP                                   tag=ibgp                         provas=41
+2026-12-17 10:29:45 WARNING BANCA SEM TAG VALIDA: In (slug=in)
+2026-12-17 10:29:47 WARNING BANCA SEM TAG VALIDA: Ins (slug=ins)
+2026-12-17 10:29:49 WARNING BANCA SEM TAG VALIDA: INSTITU (slug=institu)
+2026-12-17 10:29:52 WARNING BANCA SEM TAG VALIDA: INSTITUTO PRÓ-M (slug=instituto-pro-m)
+2026-12-17 10:29:54 WARNING BANCA SEM TAG VALIDA: UEC (slug=uec)
+2026-12-17 10:29:56 INFO BANCA OK: UFMA                                   tag=ufma                         provas=35
+2026-12-17 10:29:58 WARNING BANCA SEM TAG VALIDA: VU (slug=vu)
+2026-12-17 10:30:00 WARNING BANCA SEM TAG VALIDA: ADM (slug=adm)
+2026-12-17 10:30:03 WARNING BANCA SEM TAG VALIDA: ADM&T (slug=adm-t)
+2026-12-17 10:30:05 INFO BANCA OK: AOCP                                   tag=aocp                         provas=358
+2026-12-17 10:30:07 WARNING BANCA SEM TAG VALIDA: CCV-UF (slug=ccv-uf)
+2026-12-17 10:30:09 WARNING BANCA SEM TAG VALIDA: CESGR (slug=cesgr)
+2026-12-17 10:30:11 WARNING BANCA SEM TAG VALIDA: CESGRANR (slug=cesgranr)
+2026-12-17 10:30:14 WARNING BANCA SEM TAG VALIDA: CEV-URC (slug=cev-urc)
+2026-12-17 10:30:16 WARNING BANCA SEM TAG VALIDA: COMPER (slug=comper)
+2026-12-17 10:30:18 WARNING BANCA SEM TAG VALIDA: COPESE (slug=copese)
+2026-12-17 10:30:20 WARNING BANCA SEM TAG VALIDA: COSEA (slug=cosea)
+2026-12-17 10:30:22 WARNING BANCA SEM TAG VALIDA: CPCO (slug=cpco)
+2026-12-17 10:30:25 WARNING BANCA SEM TAG VALIDA: CS-U (slug=cs-u)
+2026-12-17 10:30:27 WARNING BANCA SEM TAG VALIDA: FAD (slug=fad)
+2026-12-17 10:30:29 INFO BANCA OK: FAUEL                                  tag=fauel                        provas=113
+2026-12-17 10:30:31 WARNING BANCA SEM TAG VALIDA: FCC pa (slug=fcc-pa)
+2026-12-17 10:30:33 INFO BANCA OK: FEMA                                   tag=fema                         provas=12
+2026-12-17 10:30:36 WARNING BANCA SEM TAG VALIDA: FUMA (slug=fuma)
+2026-12-17 10:30:38 WARNING BANCA SEM TAG VALIDA: FUNDATE (slug=fundate)
+2026-12-17 10:30:40 WARNING BANCA SEM TAG VALIDA: FUNDE (slug=funde)
+2026-12-17 10:30:42 INFO BANCA OK: FUNDEP                                 tag=fundep                       provas=633
+2026-12-17 10:30:44 WARNING BANCA SEM TAG VALIDA: IADE (slug=iade)
+2026-12-17 10:30:47 WARNING BANCA SEM TAG VALIDA: IBA (slug=iba)
+2026-12-17 10:30:49 WARNING BANCA SEM TAG VALIDA: IBAD (slug=ibad)
+2026-12-17 10:30:51 WARNING BANCA SEM TAG VALIDA: IBADE pa (slug=ibade-pa)
+2026-12-17 10:30:53 WARNING BANCA SEM TAG VALIDA: IBADE par (slug=ibade-par)
+2026-12-17 10:30:55 WARNING BANCA SEM TAG VALIDA: Insti (slug=insti)
+2026-12-17 10:30:58 WARNING BANCA SEM TAG VALIDA: INSTITUTO (slug=instituto)
+2026-12-17 10:31:00 WARNING BANCA SEM TAG VALIDA: MS CO (slug=ms-co)
+2026-12-17 10:31:02 WARNING BANCA SEM TAG VALIDA: NC-UF (slug=nc-uf)
+2026-12-17 10:31:04 WARNING BANCA SEM TAG VALIDA: NC-UFPR pa (slug=nc-ufpr-pa)
+2026-12-17 10:31:06 WARNING BANCA SEM TAG VALIDA: NUC (slug=nuc)
+2026-12-17 10:31:09 WARNING BANCA SEM TAG VALIDA: Pre (slug=pre)
+2026-12-17 10:31:11 WARNING BANCA SEM TAG VALIDA: Qu (slug=qu)
+2026-12-17 10:31:13 WARNING BANCA SEM TAG VALIDA: Quadri (slug=quadri)
+2026-12-17 10:31:15 WARNING BANCA SEM TAG VALIDA: SELE (slug=sele)
+2026-12-17 10:31:17 WARNING BANCA SEM TAG VALIDA: SELECON pa (slug=selecon-pa)
+2026-12-17 10:31:20 WARNING BANCA SEM TAG VALIDA: SELECON par (slug=selecon-par)
+2026-12-17 10:31:22 INFO BANCA OK: SUGEP - UFRPE                          tag=sugep-ufrpe                  provas=35
+2026-12-17 10:31:24 WARNING BANCA SEM TAG VALIDA: UECE-CE (slug=uece-ce)
+2026-12-17 10:31:26 INFO BANCA OK: UEG                                    tag=ueg                          provas=86
+2026-12-17 10:31:28 INFO BANCA OK: UEM                                    tag=uem                          provas=17
+2026-12-17 10:31:31 INFO BANCA OK: UFMT                                   tag=ufmt                         provas=254
+2026-12-17 10:31:33 WARNING BANCA SEM TAG VALIDA: UFU-MG pa (slug=ufu-mg-pa)
+2026-12-17 10:31:35 INFO BANCA OK: Unesc                                  tag=unesc                        provas=7
+2026-12-17 10:31:37 WARNING BANCA SEM TAG VALIDA: VUNESP par (slug=vunesp-par)
+2026-12-17 10:31:39 WARNING BANCA SEM TAG VALIDA: ADM&TE (slug=adm-te)
+2026-12-17 10:31:42 WARNING BANCA SEM TAG VALIDA: AMAU (slug=amau)
+2026-12-17 10:31:44 WARNING BANCA SEM TAG VALIDA: CEPS-U (slug=ceps-u)
+2026-12-17 10:31:46 INFO BANCA OK: CEPUERJ                                tag=cepuerj                      provas=35
+2026-12-17 10:31:48 WARNING BANCA SEM TAG VALIDA: CESGRANRI (slug=cesgranri)
+2026-12-17 10:31:50 WARNING BANCA SEM TAG VALIDA: CETRE (slug=cetre)
+2026-12-17 10:31:53 INFO BANCA OK: CEV-URCA                               tag=cev-urca                     provas=77
+2026-12-17 10:31:55 WARNING BANCA SEM TAG VALIDA: Colégio Pedro (slug=colegio-pedro)
+2026-12-17 10:31:57 WARNING BANCA SEM TAG VALIDA: COMPE (slug=compe)
+2026-12-17 10:31:59 WARNING BANCA SEM TAG VALIDA: CONSU (slug=consu)
+2026-12-17 10:32:01 WARNING BANCA SEM TAG VALIDA: CONSUL (slug=consul)
+2026-12-17 10:32:04 WARNING BANCA SEM TAG VALIDA: CONT (slug=cont)
+2026-12-17 10:32:06 WARNING BANCA SEM TAG VALIDA: COP (slug=cop)
+2026-12-17 10:32:08 WARNING BANCA SEM TAG VALIDA: COS (slug=cos)
+2026-12-17 10:32:10 WARNING BANCA SEM TAG VALIDA: COSE (slug=cose)
+2026-12-17 10:32:12 WARNING BANCA SEM TAG VALIDA: COT (slug=cot)
+2026-12-17 10:32:15 WARNING BANCA SEM TAG VALIDA: COTE (slug=cote)
+2026-12-17 10:32:17 WARNING BANCA SEM TAG VALIDA: CPC (slug=cpc)
+2026-12-17 10:32:19 WARNING BANCA SEM TAG VALIDA: FADES (slug=fades)
+2026-12-17 10:32:21 WARNING BANCA SEM TAG VALIDA: FADESP pa (slug=fadesp-pa)
+2026-12-17 10:32:24 INFO BANCA OK: FAU                                    tag=fau                          provas=74
+2026-12-17 10:32:26 INFO BANCA OK: FAURGS                                 tag=faurgs                       provas=58
+2026-12-17 10:32:28 WARNING BANCA SEM TAG VALIDA: FCC par (slug=fcc-par)
+2026-12-17 10:32:30 INFO BANCA OK: FUNDEP (                               tag=fundep                       provas=633
+2026-12-17 10:32:32 WARNING BANCA SEM TAG VALIDA: FUNDEP (G (slug=fundep-g)
+2026-12-17 10:32:35 INFO BANCA OK: FUNDEP (Gestão de Concursos)           tag=fundep-gestao-de-concursos   provas=158
+2026-12-17 10:32:37 WARNING BANCA SEM TAG VALIDA: IDEC (slug=idec)
+2026-12-17 10:32:39 WARNING BANCA SEM TAG VALIDA: IF (slug=if)
+2026-12-17 10:32:41 WARNING BANCA SEM TAG VALIDA: INS (slug=ins)
+2026-12-17 10:32:43 WARNING BANCA SEM TAG VALIDA: INST (slug=inst)
+2026-12-17 10:32:45 WARNING BANCA SEM TAG VALIDA: INSTIT (slug=instit)
+2026-12-17 10:32:48 WARNING BANCA SEM TAG VALIDA: INSTITUT (slug=institut)
+2026-12-17 10:32:50 WARNING BANCA SEM TAG VALIDA: Instituto Aces (slug=instituto-aces)
+2026-12-17 10:32:52 INFO BANCA OK: MPE-BA                                 tag=mpe-ba                       provas=29
+2026-12-17 10:32:54 INFO BANCA OK: MPE-SC                                 tag=mpe-sc                       provas=46
+2026-12-17 10:32:56 WARNING BANCA SEM TAG VALIDA: MS CON (slug=ms-con)
+2026-12-17 10:32:59 WARNING BANCA SEM TAG VALIDA: NC (slug=nc)
+2026-12-17 10:33:01 WARNING BANCA SEM TAG VALIDA: NC-UFP (slug=nc-ufp)
+2026-12-17 10:33:03 WARNING BANCA SEM TAG VALIDA: NC-UFPR par (slug=nc-ufpr-par)
+2026-12-17 10:33:05 WARNING BANCA SEM TAG VALIDA: NUCE (slug=nuce)
+2026-12-17 10:33:07 WARNING BANCA SEM TAG VALIDA: Prefeit (slug=prefeit)
+2026-12-17 10:33:10 WARNING BANCA SEM TAG VALIDA: Quad (slug=quad)
+2026-12-17 10:33:12 WARNING BANCA SEM TAG VALIDA: SEL (slug=sel)
+2026-12-17 10:33:14 WARNING BANCA SEM TAG VALIDA: SUGEP (slug=sugep)
+2026-12-17 10:33:16 WARNING BANCA SEM TAG VALIDA: SUGEP - UFRP (slug=sugep-ufrp)
+2026-12-17 10:33:18 WARNING BANCA SEM TAG VALIDA: UECE-C (slug=uece-c)
+2026-12-17 10:33:21 WARNING BANCA SEM TAG VALIDA: UEM par (slug=uem-par)
+2026-12-17 10:33:23 WARNING BANCA SEM TAG VALIDA: UF (slug=uf)
+2026-12-17 10:33:25 WARNING BANCA SEM TAG VALIDA: UNEMAT pa (slug=unemat-pa)
+2026-12-17 10:33:27 INFO BANCA OK: UNESP                                  tag=unesp                        provas=18
+2026-12-17 10:33:29 INFO BANCA OK: UPE                                    tag=upe                          provas=46
+2026-12-17 10:33:32 WARNING BANCA SEM TAG VALIDA: UPEN (slug=upen)
+2026-12-17 10:33:34 INFO BANCA OK: UTFPR                                  tag=utfpr                        provas=19
+2026-12-17 10:33:36 WARNING BANCA SEM TAG VALIDA: CEBRASPE (slug=cebraspe)
+2026-12-17 10:33:38 WARNING BANCA SEM TAG VALIDA: FAPEAM (slug=fapeam)
+2026-12-17 10:33:40 WARNING BANCA SEM TAG VALIDA: FAPES (slug=fapes)
+2026-12-17 10:33:43 WARNING BANCA SEM TAG VALIDA: COPEVE (slug=copeve)
+2026-12-17 10:33:45 WARNING BANCA SEM TAG VALIDA: UPF (slug=upf)
+2026-12-17 10:33:47 INFO BANCA OK: UNIOESTE                               tag=unioeste                     provas=17
+2026-12-17 10:33:49 INFO BANCA OK: UFRJ                                   tag=ufrj                         provas=295
+2026-12-17 10:33:51 WARNING BANCA SEM TAG VALIDA: UNB (slug=unb)
+2026-12-17 10:33:54 WARNING BANCA SEM TAG VALIDA: INÉDITA (slug=inedita)
+2026-12-17 10:33:56 WARNING BANCA SEM TAG VALIDA: ALESPE (slug=alespe)
+2026-12-17 10:33:58 WARNING BANCA SEM TAG VALIDA: FATEC (slug=fatec)
+2026-12-17 10:34:00 WARNING BANCA SEM TAG VALIDA: CONSULTORIA EM RECURSOS HUMANOS (slug=consultoria-em-recursos-humanos)

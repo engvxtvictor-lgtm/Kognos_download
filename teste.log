@@ -1,0 +1,17 @@
+2026-12-17 10:34:48 INFO robots.txt carregado; User-Agent=EstudeGratisEstudoPessoal/1.0 (download de provas para estudo pessoal)
+2026-12-17 10:34:48 INFO === BANCA cespe (tag=cespe, acervo=) ===
+2026-12-17 10:34:52 INFO OK   cespe      prova    prova-analista-superior-pge-pe-2019                          121258 bytes
+2026-12-17 10:34:54 INFO OK   cespe      gabarito prova-analista-superior-pge-pe-2019                          179717 bytes
+2026-12-17 10:34:56 INFO OK   cespe      prova    prova-analista-superior-slu-df-2019                          284814 bytes
+2026-12-17 10:34:58 INFO OK   cespe      gabarito prova-analista-superior-slu-df-2019                           86195 bytes
+2026-12-17 10:35:01 INFO OK   cespe      prova    prova-analista-administrador-slu-df-2019                     129007 bytes
+2026-12-17 10:35:03 INFO OK   cespe      gabarito prova-analista-administrador-slu-df-2019                      86129 bytes
+2026-12-17 10:35:03 INFO Banca cespe concluida: 3 provas processadas
+2026-12-17 10:35:03 INFO === BANCA fcc (tag=fcc, acervo=) ===
+2026-12-17 10:35:07 INFO OK   fcc        prova    prova-administrador-afap-2019                                258000 bytes
+2026-12-17 10:35:09 INFO OK   fcc        gabarito prova-administrador-afap-2019                                 49963 bytes
+2026-12-17 10:35:12 INFO OK   fcc        prova    prova-advogado-afap-2019                                     264302 bytes
+2026-12-17 10:35:14 INFO OK   fcc        gabarito prova-advogado-afap-2019                                      48826 bytes
+2026-12-17 10:35:16 INFO OK   fcc        prova    prova-agente-afap-2019                                       213880 bytes
+2026-12-17 10:35:18 INFO OK   fcc        gabarito prova-agente-afap-2019                                        49356 bytes
+2026-12-17 10:35:18 INFO Banca fcc concluida: 3 provas processadas

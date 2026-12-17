@@ -1,0 +1,7 @@
+2026-12-17 09:54:30 INFO robots.txt carregado; User-Agent=EstudeGratisEstudoPessoal/1.0 (download de provas para estudo pessoal)
+2026-12-17 09:54:30 INFO === BANCA cespe (tag=cespe, acervo=) ===
+2026-12-17 09:54:54 INFO robots.txt carregado; User-Agent=EstudeGratisEstudoPessoal/1.0 (download de provas para estudo pessoal)
+2026-12-17 09:54:54 INFO === BANCA cespe (tag=cespe, acervo=) ===
+2026-12-17 09:55:11 INFO OK   cespe      prova    prova-analista-superior-pge-pe-2019                          121258 bytes
+2026-12-17 09:55:16 INFO OK   cespe      gabarito prova-analista-superior-pge-pe-2019                          179717 bytes
+2026-12-17 09:55:16 INFO Banca cespe concluida: 1 provas processadas

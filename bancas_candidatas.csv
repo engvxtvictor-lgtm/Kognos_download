@@ -1,0 +1,339 @@
+﻿banca,ocorrencias_descricao,slug_testado,verificado
+CESPE,211,cespe,sim
+CESGRANRIO,62,cesgranrio,sim
+FGV,58,fgv,sim
+COSEAC,48,coseac,sim
+FCC,44,fcc,sim
+FADESP,32,fadesp,sim
+IBADE,30,ibade,sim
+CS-UFG,28,cs-ufg,sim
+FUMARC,28,fumarc,sim
+IADES,28,iades,sim
+CCV-UFC,25,ccv-ufc,sim
+NUCEPE,23,nucepe,sim
+NC-UFPR,22,nc-ufpr,sim
+VUNESP,22,vunesp,sim
+UFPR,21,ufpr,sim
+IF-PA,18,if-pa,sim
+COMPERVE,17,comperve,sim
+COMVEST UFAM,17,comvest-ufam,sim
+FUNDATEC,17,fundatec,sim
+FURB,16,furb,sim
+CES,15,ces,nao
+CO,15,co,nao
+FUNRIO,15,funrio,sim
+CESP,14,cesp,sim
+IF-ES,14,if-es,sim
+UFSC,14,ufsc,sim
+CEPS-UFPA,13,ceps-ufpa,sim
+PR-4 UFRJ,13,pr-4-ufrj,sim
+UFU-MG,13,ufu-mg,sim
+FUN,12,fun,nao
+UFMG,12,ufmg,sim
+FA,11,fa,nao
+IDECAN,11,idecan,sim
+IMA,11,ima,sim
+UFTM,10,uftm,sim
+FU,9,fu,nao
+IBFC,9,ibfc,sim
+IF-RS,9,if-rs,sim
+MPE-GO,9,mpe-go,sim
+UFES,9,ufes,sim
+Colégio Pedro II,8,colegio-pedro-ii,sim
+COPEVE-UFAL,8,copeve-ufal,sim
+CPCON,8,cpcon,sim
+FC,8,fc,nao
+FCM,8,fcm,sim
+FUNCERN,8,funcern,sim
+UECE,8,uece,sim
+COM,7,com,nao
+FUND,7,fund,nao
+FUNDAT,7,fundat,nao
+Instituto,7,instituto,nao
+INSTITUTO AOCP,7,instituto-aocp,sim
+Quadrix,7,quadrix,sim
+SELECON,7,selecon,sim
+UFAC,7,ufac,sim
+UFLA,7,ufla,sim
+UFRR,7,ufrr,sim
+CETREDE,6,cetrede,sim
+COPESE - UFPI,6,copese-ufpi,sim
+COPESE - UFT,6,copese-uft,sim
+FEP,6,fep,nao
+FG,6,fg,nao
+Inst,6,inst,nao
+INSTI,6,insti,nao
+NUCEP,6,nucep,nao
+UFGD,6,ufgd,sim
+UFSM,6,ufsm,sim
+UNEMAT,6,unemat,sim
+AMAUC,5,amauc,sim
+CETAP,5,cetap,sim
+CEV,5,cev,nao
+COPERVE,5,coperve,nao
+DEPSEC,5,depsec,sim
+FEPESE,5,fepese,sim
+FGV pa,5,fgv-pa,nao
+FUM,5,fum,nao
+FUMARC pa,5,fumarc-pa,nao
+FUR,5,fur,nao
+MS CONCURSOS,5,ms-concursos,sim
+SELECO,5,seleco,nao
+UECE-CEV,5,uece-cev,sim
+UEPG,5,uepg,sim
+UERR,5,uerr,sim
+UNIFESP,5,unifesp,sim
+ADM&TEC,4,adm-tec,nao
+CET,4,cet,nao
+CONSULPAM,4,consulpam,sim
+CONSULPLAN,4,consulplan,sim
+CONTEMAX,4,contemax,sim
+COPERVE - UFSC,4,coperve-ufsc,sim
+FEPE,4,fepe,nao
+FGV par,4,fgv-par,nao
+FUNDA,4,funda,nao
+IB,4,ib,nao
+IBGP,4,ibgp,sim
+In,4,in,nao
+Ins,4,ins,nao
+INSTITU,4,institu,nao
+INSTITUTO PRÓ-M,4,instituto-pro-m,nao
+UEC,4,uec,nao
+UFMA,4,ufma,sim
+VU,4,vu,nao
+ADM,3,adm,nao
+ADM&T,3,adm-t,nao
+AOCP,3,aocp,sim
+CCV-UF,3,ccv-uf,nao
+CESGR,3,cesgr,nao
+CESGRANR,3,cesgranr,nao
+CEV-URC,3,cev-urc,nao
+COMPER,3,comper,nao
+COPESE,3,copese,nao
+COSEA,3,cosea,nao
+CPCO,3,cpco,nao
+CS-U,3,cs-u,nao
+FAD,3,fad,nao
+FAUEL,3,fauel,sim
+FCC pa,3,fcc-pa,nao
+FEMA,3,fema,sim
+FUMA,3,fuma,nao
+FUNDATE,3,fundate,nao
+FUNDE,3,funde,nao
+FUNDEP,3,fundep,sim
+IADE,3,iade,nao
+IBA,3,iba,nao
+IBAD,3,ibad,nao
+IBADE pa,3,ibade-pa,nao
+IBADE par,3,ibade-par,nao
+Insti,3,insti,nao
+INSTITUTO,3,instituto,nao
+MS CO,3,ms-co,nao
+NC-UF,3,nc-uf,nao
+NC-UFPR pa,3,nc-ufpr-pa,nao
+NUC,3,nuc,nao
+Pre,3,pre,nao
+Qu,3,qu,nao
+Quadri,3,quadri,nao
+SELE,3,sele,nao
+SELECON pa,3,selecon-pa,nao
+SELECON par,3,selecon-par,nao
+SUGEP - UFRPE,3,sugep-ufrpe,sim
+UECE-CE,3,uece-ce,nao
+UEG,3,ueg,sim
+UEM,3,uem,sim
+UFMT,3,ufmt,sim
+UFU-MG pa,3,ufu-mg-pa,nao
+Unesc,3,unesc,sim
+VUNESP par,3,vunesp-par,nao
+ADM&TE,2,adm-te,nao
+AMAU,2,amau,nao
+CEPS-U,2,ceps-u,nao
+CEPUERJ,2,cepuerj,sim
+CESGRANRI,2,cesgranri,nao
+CETRE,2,cetre,nao
+CEV-URCA,2,cev-urca,sim
+Colégio Pedro,2,colegio-pedro,nao
+COMPE,2,compe,nao
+CONSU,2,consu,nao
+CONSUL,2,consul,nao
+CONT,2,cont,nao
+COP,2,cop,nao
+COS,2,cos,nao
+COSE,2,cose,nao
+COT,2,cot,nao
+COTE,2,cote,nao
+CPC,2,cpc,nao
+FADES,2,fades,nao
+FADESP pa,2,fadesp-pa,nao
+FAU,2,fau,sim
+FAURGS,2,faurgs,sim
+FCC par,2,fcc-par,nao
+FUNDEP (,2,fundep,sim
+FUNDEP (G,2,fundep-g,nao
+FUNDEP (Gestão de Concursos),2,fundep-gestao-de-concursos,sim
+IDEC,2,idec,nao
+IF,2,if,nao
+INS,2,ins,nao
+INST,2,inst,nao
+INSTIT,2,instit,nao
+INSTITUT,2,institut,nao
+Instituto Aces,2,instituto-aces,nao
+MPE-BA,2,mpe-ba,sim
+MPE-SC,2,mpe-sc,sim
+MS CON,2,ms-con,nao
+NC,2,nc,nao
+NC-UFP,2,nc-ufp,nao
+NC-UFPR par,2,nc-ufpr-par,nao
+NUCE,2,nuce,nao
+Prefeit,2,prefeit,nao
+Quad,2,quad,nao
+SEL,2,sel,nao
+SUGEP,2,sugep,nao
+SUGEP - UFRP,2,sugep-ufrp,nao
+UECE-C,2,uece-c,nao
+UEM par,2,uem-par,nao
+UF,2,uf,nao
+UNEMAT pa,2,unemat-pa,nao
+UNESP,2,unesp,sim
+UPE,2,upe,sim
+UPEN,2,upen,nao
+UTFPR,2,utfpr,sim
+AD,1,ad,nao
+ADM&,1,adm,nao
+ADM&TEC pa,1,adm-tec-pa,nao
+AG,1,ag,nao
+AGIRH,1,agirh,nao
+AMAZUL,1,amazul,nao
+AMEOSC,1,ameosc,nao
+CCV,1,ccv,nao
+CEPS,1,ceps,nao
+CEPS-UF,1,ceps-uf,nao
+CESGRAN,1,cesgran,nao
+CETR,1,cetr,nao
+CEV-U,1,cev-u,nao
+CEV-UR,1,cev-ur,nao
+CFC,1,cfc,nao
+COMP,1,comp,nao
+COMPERV,1,comperv,nao
+COMVES,1,comves,nao
+COMVEST,1,comvest,nao
+CON,1,con,nao
+CONS,1,cons,nao
+CONSULPA,1,consulpa,nao
+CONSULPL,1,consulpl,nao
+CONSULPLA,1,consulpla,nao
+CONTEM,1,contem,nao
+CONTEMA,1,contema,nao
+COPE,1,cope,nao
+COPESE - UF,1,copese-uf,nao
+COTEC,1,cotec,nao
+CP,1,cp,nao
+CS,1,cs,nao
+CS-UFG pa,1,cs-ufg-pa,nao
+DEPS,1,deps,nao
+FACE,1,face,nao
+FADE,1,fade,nao
+FADESP par,1,fadesp-par,nao
+FAFI,1,fafi,nao
+FAPESE,1,fapese,nao
+FAUEL par,1,fauel-par,nao
+FAUR,1,faur,nao
+FAURGS pa,1,faurgs-pa,nao
+FAURGS par,1,faurgs-par,nao
+FCM par,1,fcm-par,nao
+FE,1,fe,nao
+FEPES,1,fepes,nao
+FUMAR,1,fumar,nao
+FUNC,1,func,nao
+FUNCE,1,funce,nao
+FUNCER,1,funcer,nao
+FUNCERN par,1,funcern-par,nao
+FUNDATEC pa,1,fundatec-pa,nao
+FUNDEP (Gestão,1,fundep-gestao,nao
+FUNDEP (Gestão de,1,fundep-gestao-de,nao
+GANZAROLI,1,ganzaroli,nao
+IADES pa,1,iades-pa,nao
+IBFC pa,1,ibfc-pa,nao
+IDE,1,ide,nao
+IDIB,1,idib,nao
+IE,1,ie,nao
+IESES,1,ieses,nao
+IESES pa,1,ieses-pa,nao
+IESES par,1,ieses-par,nao
+IF-ES par,1,if-es-par,nao
+IF-P,1,if-p,nao
+IF-RS pa,1,if-rs-pa,nao
+IM,1,im,nao
+IMA pa,1,ima-pa,nao
+IMA par,1,ima-par,nao
+INA,1,ina,nao
+INAZ do,1,inaz-do,nao
+INCP,1,incp,nao
+IND,1,ind,nao
+Instit,1,instit,nao
+Institu,1,institu,nao
+INSTITUTO AO,1,instituto-ao,nao
+Instituto Consulplan,1,instituto-consulplan,nao
+INSTITUTO PRÓ,1,instituto-pro,nao
+Itam,1,itam,nao
+Me,1,me,nao
+Metr,1,metr,nao
+MetroCap,1,metrocap,nao
+MPE-PR,1,mpe-pr,nao
+MPE-SP,1,mpe-sp,nao
+MS CONC,1,ms-conc,nao
+MS CONCURSOS pa,1,ms-concursos-pa,nao
+NC-U,1,nc-u,nao
+PR-4 UFRJ par,1,pr-4-ufrj-par,nao
+Pref,1,pref,nao
+PROGEP par,1,progep-par,nao
+Qua,1,qua,nao
+Quadr,1,quadr,nao
+Quadrix par,1,quadrix-par,nao
+SHDIAS,1,shdias,nao
+TJ-MT,1,tj-mt,nao
+TRF - 3ª,1,trf-3a,nao
+UDES,1,udes,nao
+UE,1,ue,nao
+UECE-CEV par,1,uece-cev-par,nao
+UEPG pa,1,uepg-pa,nao
+UERR pa,1,uerr-pa,nao
+UERR par,1,uerr-par,nao
+Ufersa,1,ufersa,nao
+UFES pa,1,ufes-pa,nao
+UFGD pa,1,ufgd-pa,nao
+UFLA par,1,ufla-par,nao
+UFM,1,ufm,nao
+UFMG pa,1,ufmg-pa,nao
+UFOP,1,ufop,nao
+UFPR par,1,ufpr-par,nao
+UFR,1,ufr,nao
+UFRR pa,1,ufrr-pa,nao
+UFRRJ,1,ufrrj,nao
+UFRRJ pa,1,ufrrj-pa,nao
+UFTM pa,1,uftm-pa,nao
+UFTM par,1,uftm-par,nao
+UFU-M,1,ufu-m,nao
+UFU-MG par,1,ufu-mg-par,nao
+UNEMAT par,1,unemat-par,nao
+UNIFAL,1,unifal,nao
+UNIFAL-MG,1,unifal-mg,nao
+UP,1,up,nao
+UPENET,1,upenet,nao
+UPENET/,1,upenet,nao
+UPENET/IAUPE,1,upenet-iaupe,nao
+UTFPR par,1,utfpr-par,nao
+VUN,1,vun,nao
+ALESPE,0,alespe,nao
+CEBRASPE,0,cebraspe,nao
+CONSULTORIA EM RECURSOS HUMANOS,0,consultoria-em-recursos-humanos,nao
+COPEVE,0,copeve,nao
+FAPEAM,0,fapeam,nao
+FAPES,0,fapes,nao
+FATEC,0,fatec,nao
+INÉDITA,0,inedita,nao
+UFRJ,0,ufrj,sim
+UNB,0,unb,nao
+UNIOESTE,0,unioeste,sim
+UPF,0,upf,nao
